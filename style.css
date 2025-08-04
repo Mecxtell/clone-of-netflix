@@ -1,0 +1,245 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.header_welcome {
+    background: linear-gradient(90deg, #e50914 0%, #ff6f00 100%);
+    color: #fff;
+    padding: 16px 0;
+    text-align: center;
+    font-size: 2rem;
+    border-radius: 8px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(229, 9, 20, 0.15);
+}
+
+
+.hero{
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);}
+.features{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.feature {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    margin: 0 10px;
+}
+
+
+.nav_menu {
+    display: flex; 
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav_menu li {
+    margin: 0 15px;
+}   
+.nav_menu a {
+    color: #ff4081;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.h1 {
+    color: #4CAF50;
+    text-align: center;
+}
+.p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+.a {
+    color: #2196F3;
+    text-decoration: none;
+}
+.a:hover {
+    text-decoration: underline;
+}
+.body {
+    font-size: 16px;
+}
+
+.cta {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #e50914;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.45);
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+.cta:hover {
+    background-color: #f40612;
+}
+
+.button_signup {
+    background-color: #ffffff;
+    color: #e50914;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.button_signup:hover {
+    background-color: #d8d4d4;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.ul {
+    list-style-type: none;
+    padding: 0;
+}
+.li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+.footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+.footer a {
+    color: #2196F3;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+    .container {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 24px;
+    }
+}
+@media (min-width: 601px) {
+    body {
+        font-size: 18px;
+    }
+    .container {
+        padding: 30px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+}
+@media (min-width: 1024px) {
+    body {
+        font-size: 20px;
+    }
+    .container {
+        padding: 40px;
+    }
+    h1 {
+        font-size: 36px;
+    }
+}
+@media print {
+    body {
+        background-color: #fff;
+        color: #000;
+    }
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+    .container {
+        box-shadow: none;
+        border: none;
+    }
+}
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+        color: #e0e0e0;
+    }
+    h1 {
+        color: #bb86fc;
+    }
+    a {
+        color: #03a9f4;
+    }
+    .container {
+        background-color: #1e1e1e;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+}
+@media (prefers-color-scheme: light) {
+    body {
+        background-color: #f4f4f4;
+        color: #333;
+    }
+    h1 {
+        color: #4CAF50;
+    }
+    a {
+        color: #2196F3;
+    }
+    .container {
+        background-color: #fff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+}
+@media (hover: hover) {
+    a:hover {
+        color: #ff5722;
+    }
+}
+@media (hover: none) {
+    a:hover {
+        color: inherit;
+    }
+}
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+    p {
+        font-size: 14px;
+    }
+}
+@media (min-width: 481px) {
+    h1 {
+        font-size: 30px;
+    }
+    p {
+        font-size: 16px;
+    }
+}
